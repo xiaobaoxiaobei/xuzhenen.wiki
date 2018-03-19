@@ -13,3 +13,4 @@
 7. tcpdump抓包分析试用
 8. 无锁队列原理
 9. Kotlin，Reactive Java，Scala，Clojure，vert.x
+10、amazon route53 intro：https://www.youtube.com/watch?v=AAq-DDbFiIE
