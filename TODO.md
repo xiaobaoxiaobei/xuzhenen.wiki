@@ -15,3 +15,4 @@
 9. Kotlin，Reactive Java，Scala，Clojure，vert.x
 10、amazon route53 intro：https://www.youtube.com/watch?v=AAq-DDbFiIE
 11、consul同其他竞品的特性对比：https://www.consul.io/intro/vs/skydns.html
+12、HTTP/2
